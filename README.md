@@ -1,6 +1,6 @@
 # MCP Dev Notes
 
-Notes backend built with .NET 10, a REST API, Swagger UI, and an HTTP MCP server.
+Notes backend built with .NET 10, an MVC notes viewer, a REST API, Swagger UI, and an HTTP MCP server.
 
 ## Run
 
@@ -11,12 +11,29 @@ dotnet run --project .\NotesBackend\NotesBackend.csproj
 
 By default, the HTTP profile uses:
 
+- MVC notes viewer: `http://localhost:5233/notes`
 - REST API: `http://localhost:5233/api/notes`
 - Swagger UI: `http://localhost:5233/swagger`
 - OpenAPI JSON: `http://localhost:5233/openapi/v1.json`
 - MCP HTTP: `http://localhost:5233/mcp`
 
+The launch profiles are configured to open the browser at `/notes` when the project starts.
+
 Notes are stored in `NotesBackend/Data/notes.json`.
+
+## Web Notes Viewer
+
+Open the MVC page at:
+
+```text
+http://localhost:5233/notes
+```
+
+The page shows notes in a two-panel layout:
+
+- The left sidebar lists all notes ordered by last update date.
+- The main panel displays the selected note content.
+- The `Refrescar` button reloads the page so notes created through REST or MCP become visible.
 
 ## REST API
 
