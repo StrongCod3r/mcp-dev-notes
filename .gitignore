@@ -1,0 +1,42 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# .NET user files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# Test results and coverage
+TestResults/
+coverage/
+coverage.xml
+coverage.cobertura.xml
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Local app data
+NotesBackend/Data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
